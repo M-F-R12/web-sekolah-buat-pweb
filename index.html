@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMK Negeri 5 Kota Bekasi</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <img src="assets/logo.png" alt="Logo SMK Negeri 5" class="logo">
+                <div>
+                    <div class="brand-name">SMK Negeri 5</div>
+                    <div class="brand-location">Kota Bekasi</div>
+                </div>
+            </div>
+
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active" data-section="home">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                        <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                    </svg>
+                    Beranda
+                </a>
+                <a href="#tentang" class="nav-link" data-section="tentang">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                    </svg>
+                    Tentang
+                </a>
+                <a href="#jurusan" class="nav-link" data-section="jurusan">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                    </svg>
+                    Jurusan
+                </a>
+                <a href="#guru" class="nav-link" data-section="guru">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="7" r="4"></circle>
+                        <path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path>
+                    </svg>
+                    Guru
+                </a>
+                <a href="#galeri" class="nav-link" data-section="galeri">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                        <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                        <polyline points="21 15 16 10 5 21"></polyline>
+                    </svg>
+                    Galeri
+                </a>
+            </div>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-bg">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="blob blob-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-logo">
+                <img src="assets/logo.png" alt="Logo SMK Negeri 5">
+            </div>
+            <h1 class="hero-title fade-in">Selamat Datang di</h1>
+            <h2 class="hero-subtitle fade-in delay-500">SMK Negeri 5 Kota Bekasi</h2>
+            <p class="hero-text fade-in delay-1000">Membangun Generasi Unggul, Kompeten, dan Berkarakter</p>
+            <div class="hero-buttons fade-in delay-1500">
+                <button class="btn btn-primary" onclick="scrollToSection('tentang')">Tentang Kami</button>
+                <button class="btn btn-outline" onclick="scrollToSection('jurusan')">Lihat Jurusan</button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="tentang" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Tentang SMK Negeri 5 Kota Bekasi</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">
+                    SMK Negeri 5 Kota Bekasi adalah lembaga pendidikan kejuruan yang berdedikasi dalam mencetak 
+                    generasi muda yang kompeten, terampil, dan siap bersaing di dunia kerja maupun industri.
+                </p>
+            </div>
+
+            <div class="vision-mission">
+                <div class="card">
+                    <h3>
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                            <circle cx="12" cy="12" r="3"></circle>
+                        </svg>
+                        Visi
+                    </h3>
+                    <p>Menjadi lembaga pendidikan kejuruan yang unggul, berkarakter, dan berwawasan lingkungan 
+                    dalam menghasilkan lulusan yang kompeten dan siap bersaing di tingkat nasional maupun internasional.</p>
+                </div>
+                <div class="card">
+                    <h3>
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <circle cx="12" cy="12" r="6"></circle>
+                            <circle cx="12" cy="12" r="2"></circle>
+                        </svg>
+                        Misi
+                    </h3>
+                    <ul>
+                        <li>• Menyelenggarakan pendidikan kejuruan yang berkualitas</li>
+                        <li>• Mengembangkan kompetensi siswa sesuai standar industri</li>
+                        <li>• Membangun karakter yang berintegritas dan berakhlak mulia</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon bg-emerald">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="8" r="7"></circle>
+                            <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                        </svg>
+                    </div>
+                    <h4>Kualitas Terjamin</h4>
+                    <p>Akreditasi A dengan standar pendidikan nasional</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon bg-blue">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <circle cx="12" cy="12" r="6"></circle>
+                            <circle cx="12" cy="12" r="2"></circle>
+                        </svg>
+                    </div>
+                    <h4>Fokus Kompetensi</h4>
+                    <p>Pembelajaran berbasis praktik dan industri</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon bg-purple">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                            <circle cx="12" cy="12" r="3"></circle>
+                        </svg>
+                    </div>
+                    <h4>Visi Jelas</h4>
+                    <p>Menghasilkan lulusan siap kerja dan berwirausaha</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon bg-pink">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                        </svg>
+                    </div>
+                    <h4>Fasilitas Modern</h4>
+                    <p>Laboratorium dan peralatan industri terkini</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Majors Section -->
+    <section id="jurusan" class="majors-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Program Keahlian</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">
+                    Pilih program keahlian yang sesuai dengan minat dan bakat Anda untuk masa depan yang gemilang
+                </p>
+            </div>
+
+            <div class="majors-grid">
+                <!-- Kimia Analisis -->
+                <div class="major-card">
+                    <div class="major-header">
+                        <div class="major-icon bg-emerald">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2"></path>
+                                <path d="M8.5 2h7"></path>
+                                <path d="M7 16h10"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Kimia Analisis</h3>
+                            <span class="badge badge-emerald">KA</span>
+                        </div>
+                    </div>
+                    <p class="major-description">
+                        Program keahlian yang mempelajari teknik analisis kimia dan instrumentasi laboratorium 
+                        untuk menghasilkan teknisi analis kimia profesional.
+                    </p>
+                    <div class="major-competencies">
+                        <h4>Kompetensi yang Dipelajari:</h4>
+                        <div class="competencies-grid">
+                            <div class="competency">✓ Analisis Kimia Kualitatif & Kuantitatif</div>
+                            <div class="competency">✓ Instrumentasi Laboratorium</div>
+                            <div class="competency">✓ Pengolahan Limbah Kimia</div>
+                            <div class="competency">✓ Quality Control Industri</div>
+                        </div>
+                    </div>
+                    <div class="major-careers">
+                        <h4>Prospek Karir:</h4>
+                        <div class="career-badges">
+                            <span class="career-badge">Analis Laboratorium</span>
+                            <span class="career-badge">QC/QA Industri</span>
+                            <span class="career-badge">Teknisi Kimia</span>
+                            <span class="career-badge">Peneliti</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Perbankan -->
+                <div class="major-card">
+                    <div class="major-header">
+                        <div class="major-icon bg-blue">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="12" y1="1" x2="12" y2="23"></line>
+                                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Perbankan dan Keuangan Mikro</h3>
+                            <span class="badge badge-blue">PKM / LPB</span>
+                        </div>
+                    </div>
+                    <p class="major-description">
+                        Program keahlian yang membekali siswa dengan kompetensi di bidang perbankan, 
+                        keuangan mikro, dan layanan perbankan modern.
+                    </p>
+                    <div class="major-competencies">
+                        <h4>Kompetensi yang Dipelajari:</h4>
+                        <div class="competencies-grid">
+                            <div class="competency">✓ Operasional Perbankan</div>
+                            <div class="competency">✓ Akuntansi Keuangan</div>
+                            <div class="competency">✓ Layanan Teller & Customer Service</div>
+                            <div class="competency">✓ Analisis Kredit & Pembiayaan</div>
+                        </div>
+                    </div>
+                    <div class="major-careers">
+                        <h4>Prospek Karir:</h4>
+                        <div class="career-badges">
+                            <span class="career-badge">Teller Bank</span>
+                            <span class="career-badge">Customer Service</span>
+                            <span class="career-badge">Marketing Bank</span>
+                            <span class="career-badge">Staff Keuangan</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RPL/PPLG -->
+                <div class="major-card">
+                    <div class="major-header">
+                        <div class="major-icon bg-purple">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Rekayasa Perangkat Lunak</h3>
+                            <span class="badge badge-purple">RPL / PPLG</span>
+                        </div>
+                    </div>
+                    <p class="major-description">
+                        Program keahlian yang fokus pada pengembangan perangkat lunak, aplikasi mobile, 
+                        web development, dan pengembangan game.
+                    </p>
+                    <div class="major-competencies">
+                        <h4>Kompetensi yang Dipelajari:</h4>
+                        <div class="competencies-grid">
+                            <div class="competency">✓ Pemrograman Web & Mobile</div>
+                            <div class="competency">✓ Database Management</div>
+                            <div class="competency">✓ UI/UX Design</div>
+                            <div class="competency">✓ Game Development</div>
+                        </div>
+                    </div>
+                    <div class="major-careers">
+                        <h4>Prospek Karir:</h4>
+                        <div class="career-badges">
+                            <span class="career-badge">Web Developer</span>
+                            <span class="career-badge">Mobile Developer</span>
+                            <span class="career-badge">Game Developer</span>
+                            <span class="career-badge">Software Engineer</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TEI -->
+                <div class="major-card">
+                    <div class="major-header">
+                        <div class="major-icon bg-orange">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+                                <rect x="9" y="9" width="6" height="6"></rect>
+                                <line x1="9" y1="1" x2="9" y2="4"></line>
+                                <line x1="15" y1="1" x2="15" y2="4"></line>
+                                <line x1="9" y1="20" x2="9" y2="23"></line>
+                                <line x1="15" y1="20" x2="15" y2="23"></line>
+                                <line x1="20" y1="9" x2="23" y2="9"></line>
+                                <line x1="20" y1="14" x2="23" y2="14"></line>
+                                <line x1="1" y1="9" x2="4" y2="9"></line>
+                                <line x1="1" y1="14" x2="4" y2="14"></line>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Teknik Elektronika Industri</h3>
+                            <span class="badge badge-orange">TEI</span>
+                        </div>
+                    </div>
+                    <p class="major-description">
+                        Program keahlian yang mempelajari sistem kontrol industri, PLC, robotika, 
+                        dan maintenance peralatan elektronika industri.
+                    </p>
+                    <div class="major-competencies">
+                        <h4>Kompetensi yang Dipelajari:</h4>
+                        <div class="competencies-grid">
+                            <div class="competency">✓ Sistem Kontrol Elektronik</div>
+                            <div class="competency">✓ PLC & SCADA</div>
+                            <div class="competency">✓ Robotika Industri</div>
+                            <div class="competency">✓ Maintenance Elektronik</div>
+                        </div>
+                    </div>
+                    <div class="major-careers">
+                        <h4>Prospek Karir:</h4>
+                        <div class="career-badges">
+                            <span class="career-badge">Teknisi Elektronik</span>
+                            <span class="career-badge">Operator PLC</span>
+                            <span class="career-badge">Maintenance Engineer</span>
+                            <span class="career-badge">Teknisi Otomasi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teachers Section -->
+    <section id="guru" class="teachers-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Tenaga Pendidik Kami</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">
+                    Didukung oleh tenaga pendidik yang kompeten, berpengalaman, dan berdedikasi tinggi
+                </p>
+            </div>
+
+            <div class="teachers-grid" id="teachersGrid"></div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="galeri" class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Galeri Kegiatan</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">
+                    Dokumentasi kegiatan dan prestasi siswa SMK Negeri 5 Kota Bekasi
+                </p>
+            </div>
+
+            <!-- Slideshow -->
+            <div class="slideshow-wrapper">
+                <div class="slideshow-container" id="slideshow">
+                    <!-- Slides will be inserted here by JavaScript -->
+                </div>
+                <div class="slideshow-indicators" id="indicators"></div>
+            </div>
+            <p class="slideshow-hint">Arahkan kursor ke gambar untuk menjeda slideshow</p>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid" id="galleryGrid"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-brand">
+                        <img src="assets/logo.png" alt="Logo SMK Negeri 5">
+                        <div>
+                            <div class="footer-brand-name">SMK Negeri 5</div>
+                            <div class="footer-brand-location">Kota Bekasi</div>
+                        </div>
+                    </div>
+                    <p>Membangun generasi unggul, kompeten, dan berkarakter untuk masa depan Indonesia yang lebih baik.</p>
+                </div>
+
+                <div class="footer-contact">
+                    <h3>Kontak Kami</h3>
+                    <div class="contact-item">
+                        <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        <span>Jl. Pendidikan No. 123, Bekasi Timur, Kota Bekasi, Jawa Barat 17113</span>
+                    </div>
+                    <div class="contact-item">
+                        <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                        <span>(021) 1234-5678</span>
+                    </div>
+                    <div class="contact-item">
+                        <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        <span>info@smkn5bekasi.sch.id</span>
+                    </div>
+                </div>
+
+                <div class="footer-social">
+                    <h3>Ikuti Kami</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#fff"></polygon>
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="operating-hours">
+                        <p><strong>Jam Operasional:</strong></p>
+                        <p>Senin - Jumat: 07:00 - 16:00 WIB</p>
+                        <p>Sabtu: 07:00 - 12:00 WIB</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 SMK Negeri 5 Kota Bekasi. Hak Cipta Dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
